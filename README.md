@@ -103,6 +103,26 @@ npm run preview
 
 ---
 
+## Deploy on Render
+
+This repository includes a ready-to-use Render Blueprint ([`render.yaml`](./render.yaml)) configured as a **Static Site** with Vite build settings, SPA rewrite rules, caching, and security headers.
+
+**One-click Blueprint deploy:**
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/abhi33650/midnight-sorry)
+
+Or manually in the [Render Dashboard](https://dashboard.render.com/):
+
+1. Click **New → Static Site** (or **New → Blueprint**).
+2. Connect the `abhi33650/midnight-sorry` GitHub repository (`main` branch).
+3. Use these settings (auto-filled when using Blueprint):
+   - **Build Command**: `npm ci && npm run build`
+   - **Publish Directory**: `dist`
+   - **Environment Variable**: `NODE_VERSION=22`
+   - **Rewrite Rule**: `/*` → `/index.html`
+
+---
+
 ## Asset Credits & Licenses
 
 - **Deep-space nebula photography**: Loaded from [Unsplash](https://unsplash.com) (NASA / Jeremy Thomas, Solen Feyissa, Aron Visuals) under the [Unsplash License](https://unsplash.com/license), with automatic CSS gradient fallbacks when offline.
